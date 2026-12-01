@@ -1,3 +1,5 @@
+import { PaperFigure } from "./paper-figure";
+
 type Publication = {
   id: string;
   title: string;
@@ -107,16 +109,13 @@ export function Publications({ standalone = false }: { standalone?: boolean }) {
   return (
     <>
       <Heading id="publications" className="section-title">📝 Selected Publications</Heading>
-      {publications.map((paper) => (
+      {publications.filter((paper) => paper.id !== "rcs").map((paper) => (
         <article className="paper-box" key={paper.id} aria-labelledby={`paper-${paper.id}`}>
           <figure className="paper-box-image">
             <div className="paper-figure-wrap">
               <span className="badge">{paper.badge}</span>
-              <a className="paper-figure-link" href={`./images/papers/${paper.figure}`} target="_blank" rel="noopener noreferrer" aria-label={`View ${paper.id === "rcs" ? "RCS method" : paper.id.toUpperCase() + " architecture"} at full size`}>
-                <img src={`./images/papers/${paper.figure}`} alt={paper.figureAlt} width={paper.figureWidth} height={paper.figureHeight} loading="lazy" />
-              </a>
             </div>
-            <figcaption><a href={`./images/papers/${paper.figure}`} target="_blank" rel="noopener noreferrer">View {paper.id === "rcs" ? "method overview" : "architecture"} <span aria-hidden="true">↗</span></a></figcaption>
+            <PaperFigure src={`./images/papers/${paper.figure}`} alt={paper.figureAlt} title={paper.title} width={paper.figureWidth} height={paper.figureHeight} />
           </figure>
           <div className="paper-box-text">
             <p className="paper-authors"><Authors names={paper.authors} /></p>

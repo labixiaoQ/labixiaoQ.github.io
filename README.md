@@ -2,7 +2,9 @@
 
 Next.js source for the latest personal homepage, migrated from the local
 `personal_ website` export. The sidebar layout, portrait, LAMDA logo, template styles, and attribution are
-preserved. Publication rows display original manuscript figures and citations.
+preserved. Selected publication rows display original manuscript figures and citations for
+the three agent papers; the RCS paper remains in the full publication list.
+Architecture figures enlarge in a dialog on the current page.
 
 ## Develop and preview
 
