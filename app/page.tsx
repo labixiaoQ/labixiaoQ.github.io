@@ -14,7 +14,7 @@ export default function Home() {
         <a className="edu-logo-link" href="https://www.nju.edu.cn/"><img src="./images/nanjing-emblem.jpg" className="edu-logo" alt="Nanjing University emblem" width="40" height="40" /></a>
         <div className="education-details">
           <div className="education-primary"><strong>Nanjing University</strong> · Ph.D. Student · <a href="https://www.lamda.nju.edu.cn/">LAMDA Group</a> · Electronic Information</div>
-          <div className="education-secondary"><time dateTime="2026-09">Sep 2026</time> – Present · Advisors: Lanzhe Guo and Yufeng Li</div>
+          <div className="education-secondary"><time dateTime="2026-09">Sep 2026</time> – Present · Advisors: <a href="https://www.lamda.nju.edu.cn/guolz/" title="郭兰哲">Lanzhe Guo</a> and <a href="https://cs.nju.edu.cn/liyf/" title="李宇峰">Yufeng Li</a></div>
         </div>
         <div className="lamda-watermark" aria-hidden="true">
           <img src="./LAMDA.png" alt="" width="206" height="87" />
