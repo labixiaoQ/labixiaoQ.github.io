@@ -12,18 +12,27 @@ export default function Home() {
       <h2 id="educations" className="section-title">🎓 Education</h2>
       <div className="edu-entry edu-entry--doctoral">
         <a className="edu-logo-link" href="https://www.nju.edu.cn/"><img src="./images/nanjing-emblem.jpg" className="edu-logo" alt="Nanjing University emblem" width="40" height="40" /></a>
-        <div className="education-details"><strong>Nanjing University</strong> · Ph.D. Student<br /><a href="https://www.lamda.nju.edu.cn/">LAMDA Group</a><br /><span className="project-date"><time dateTime="2026-09">September 2026</time> – Present · Advisors: Lanzhe Guo and Yufeng Li</span></div>
+        <div className="education-details">
+          <div className="education-primary"><strong>Nanjing University</strong> · Ph.D. Student · <a href="https://www.lamda.nju.edu.cn/">LAMDA Group</a> · Electronic Information</div>
+          <div className="education-secondary"><time dateTime="2026-09">Sep 2026</time> – Present · Advisors: Lanzhe Guo and Yufeng Li</div>
+        </div>
         <div className="lamda-watermark" aria-hidden="true">
           <img src="./LAMDA.png" alt="" width="206" height="87" />
         </div>
       </div>
       <div className="edu-entry edu-entry--research">
         <a className="edu-logo-link" href="https://www.hkust-gz.edu.cn/"><img src="./images/hkustgz-logo.png" className="edu-logo edu-logo--hkustgz" alt="HKUST (Guangzhou) emblem" width="40" height="40" /></a>
-        <div><strong>Hong Kong University of Science and Technology (Guangzhou)</strong> · Research Assistant<br />Open-world agents and multi-agent strategic interaction<br /><span className="project-date"><time dateTime="2025-05">May 2025</time> – <time dateTime="2026-07">July 2026</time></span></div>
+        <div className="education-details">
+          <div className="education-primary"><strong title="Hong Kong University of Science and Technology (Guangzhou)">HKUST (Guangzhou)</strong> · Research Assistant · Open-world Agents &amp; Multi-agent Systems</div>
+          <div className="education-secondary"><time dateTime="2025-05">May 2025</time> – <time dateTime="2026-07">Jul 2026</time></div>
+        </div>
       </div>
       <div className="edu-entry">
         <a className="edu-logo-link" href="https://www.xidian.edu.cn/"><img src="./images/xidian-emblem.jpg" className="edu-logo" alt="Xidian University emblem" width="40" height="40" /></a>
-        <div><strong>Xidian University</strong> · Master’s Degree<br />Information and Communication Engineering<br />State Key Laboratory of Radar Signal Processing<br /><span className="project-date"><time dateTime="2021-09">September 2021</time> – <time dateTime="2024-06">June 2024</time></span></div>
+        <div className="education-details">
+          <div className="education-primary"><strong>Xidian University</strong> · Master’s · <span title="State Key Laboratory of Radar Signal Processing">Radar Signal Processing Lab</span> · Information &amp; Communication Engineering</div>
+          <div className="education-secondary"><time dateTime="2021-09">Sep 2021</time> – <time dateTime="2024-06">Jun 2024</time></div>
+        </div>
       </div>
       <h2 id="research" className="section-title">🔎 Research Interests</h2>
       <ul className="research-list">
