@@ -24,14 +24,14 @@ export default function Home() {
         <a className="edu-logo-link" href="https://www.hkust-gz.edu.cn/"><img src="./images/hkustgz-logo.png" className="edu-logo edu-logo--hkustgz" alt="HKUST (Guangzhou) emblem" width="40" height="40" /></a>
         <div className="education-details">
           <div className="education-primary"><strong title="Hong Kong University of Science and Technology (Guangzhou)">HKUST (Guangzhou)</strong> · Research Assistant · Open-world Agents &amp; Multi-agent Systems</div>
-          <div className="education-secondary"><time dateTime="2025-05">May 2025</time> – <time dateTime="2026-07">Jul 2026</time></div>
+          <div className="education-secondary"><time dateTime="2025-05">May 2025</time> – <time dateTime="2026-07">Jul 2026</time> · Advisor: <a href="https://changhao-chen.github.io/" title="陈昶昊">Changhao Chen</a></div>
         </div>
       </div>
       <div className="edu-entry">
         <a className="edu-logo-link" href="https://www.xidian.edu.cn/"><img src="./images/xidian-emblem.jpg" className="edu-logo" alt="Xidian University emblem" width="40" height="40" /></a>
         <div className="education-details">
           <div className="education-primary"><strong>Xidian University</strong> · Master’s · <span title="State Key Laboratory of Radar Signal Processing">Radar Signal Processing Lab</span> · Information &amp; Communication Engineering</div>
-          <div className="education-secondary"><time dateTime="2021-09">Sep 2021</time> – <time dateTime="2024-06">Jun 2024</time></div>
+          <div className="education-secondary"><time dateTime="2021-09">Sep 2021</time> – <time dateTime="2024-06">Jun 2024</time> · Advisors: <a href="https://web.xidian.edu.cn/rxie/" title="谢荣">Rong Xie</a>, <a href="https://web.xidian.edu.cn/ranlei/" title="冉磊">Lei Ran</a> and <a href="https://web.xidian.edu.cn/liuzheng/" title="刘峥">Zheng Liu</a></div>
         </div>
       </div>
       <h2 id="research" className="section-title">🔎 Research Interests</h2>
