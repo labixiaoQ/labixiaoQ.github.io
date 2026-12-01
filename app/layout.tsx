@@ -18,8 +18,13 @@ export const metadata: Metadata = {
     images: ["/renmin-cheng.jpg"],
   },
   icons: {
-    icon: "/favicon.svg",
-    shortcut: "/favicon.svg",
+    icon: [
+      { url: "/favicon-rc.ico", sizes: "any" },
+      { url: "/favicon-rc.svg", type: "image/svg+xml", sizes: "any" },
+      { url: "/favicon-rc.png", type: "image/png", sizes: "64x64" },
+    ],
+    shortcut: "/favicon-rc.ico",
+    apple: "/apple-touch-icon.png",
   },
 };
 
