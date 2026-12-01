@@ -38,7 +38,11 @@ test("preserves the supplied research and honest blog empty state", async () => 
   for (const html of [home, publications]) {
     assert.match(html, /WISE: A Long-Horizon Agent in Minecraft with Why-Which Reasoning/);
     assert.match(html, /Research on RCS Measurement Methods Based on Global Adaptive Extraction/);
-    assert.match(html, /Concept illustration/);
+    assert.doesNotMatch(html, /Concept illustration|wise-world\.webp/);
+    for (const figure of ["wise-architecture.png", "hoi4-bench-architecture.png", "segue-architecture.png", "rcs-method.png"]) {
+      assert.ok(html.includes(`images/papers/${figure}`), `Missing paper figure: ${figure}`);
+    }
+    assert.match(html, /<strong class="paper-author-self">Renmin Cheng<\/strong>/);
   }
   assert.match(software, /github.com\/labixiaoQ\/MrSteve/);
   assert.match(blog, /No posts yet/);

@@ -116,3 +116,27 @@ body #main { max-width: 1240px; margin: 32px auto 0; padding: 0 32px; display: g
 
 /* Display the emblem at the left of HKUST(GZ)'s official horizontal logo. */
 #main .edu-logo.edu-logo--hkustgz { width: calc(40px * 70 / 106); object-fit: cover; object-position: left center; }
+
+/* Publication rows: original paper figure on the left, citation on the right. */
+#main .paper-box { padding: 24px 0 28px; }
+#main .paper-box .paper-box-image { margin: 0; }
+#main .paper-box .paper-figure-wrap .badge { position: static; display: inline-block; margin: 0 0 10px; font-size: 11px; }
+#main .paper-figure-link { display: block; padding: 10px; border: 1px solid #e6eaf0; border-radius: 6px; background: #fff; }
+#main .paper-box .paper-box-image img { width: 100%; height: auto; max-height: 260px; object-fit: contain; border-radius: 0; box-shadow: none; transform: none; }
+#main .paper-figure-link:hover { border-color: #a8bddb; }
+#main .paper-box .paper-box-image figcaption { margin-top: 7px; font-size: 11px; color: #6c7785; }
+#main .paper-author-self { padding: 2px 5px; border-radius: 3px; background: #edf2f8; color: #28466e; font-weight: 700; white-space: nowrap; }
+#main .paper-box .paper-authors { margin-bottom: 10px; line-height: 1.9; }
+#main .paper-title { font-size: 16px; line-height: 1.55; color: #303b47; }
+#main .paper-status { white-space: nowrap; }
+#main .paper-status--published, #main .paper-status--accepted { color: #336346; }
+#main .paper-actions { display: flex; flex-wrap: wrap; align-items: start; gap: 10px; margin-top: 12px; }
+#main .paper-bibtex { min-width: 0; }
+#main .paper-bibtex summary { width: fit-content; cursor: pointer; border: 1px solid #cdd9eb; border-radius: 4px; padding: 3px 12px; color: #224b8d; font-size: 13px; }
+#main .paper-bibtex summary:hover { background: #f1f5fc; border-color: #00369f; }
+#main .paper-bibtex[open] { flex-basis: 100%; }
+#main .paper-bibtex pre { max-width: 100%; margin: 10px 0 0; padding: 14px; border: 1px solid #e4e9f1; border-radius: 5px; background: #f7f9fc; white-space: pre-wrap; overflow-wrap: anywhere; font-size: 12px; line-height: 1.65; }
+#main .gs-pub-authors { line-height: 1.9; }
+
+#main .paper-box .paper-box-image figcaption a { color: inherit; text-decoration: none; }
+#main .paper-box .paper-box-image figcaption a:hover { color: #224b8d; text-decoration: underline; }

@@ -1,8 +1,8 @@
 # Renmin Cheng — Academic Homepage
 
 Next.js source for the latest personal homepage, migrated from the local
-`personal_ website` export. The sidebar layout, portrait, LAMDA logo, WISE
-concept illustration, template styles, and attribution are preserved.
+`personal_ website` export. The sidebar layout, portrait, LAMDA logo, template styles, and attribution are
+preserved. Publication rows display original manuscript figures and citations.
 
 ## Develop and preview
 
@@ -37,9 +37,10 @@ Run `npm run lint` for source checks.
 
 Education, experience, and publication statuses follow the user-supplied final CV
 (updated 2026-11-18). Undergraduate education is intentionally omitted.
-WISE is listed as accepted at TMLR; HOI4-Bench and SEGUE remain submitted.
-Private contact details and detailed project performance claims are omitted. The WISE image is labeled as a concept
-illustration. No blog posts, publication metrics, or extra credentials are invented.
+WISE is published at TMLR (2026), and the RCS paper is published in Radar Science
+and Technology (2024); HOI4-Bench and SEGUE retain their supplied submitted statuses.
+Private contact details and detailed project performance claims are omitted. Publication rows use original architecture/method figures from the manuscripts;
+provenance is recorded in `public/images/papers/README.md`. No blog posts, publication metrics, or extra credentials are invented.
 The original template JavaScript is archived but not loaded; the responsive
 navigation and profile links work without it.
 
