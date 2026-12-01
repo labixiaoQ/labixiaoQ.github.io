@@ -9,13 +9,13 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Renmin Cheng | Academic Home",
     description: "Game Agents, Embodied AI, and LLM Agents.",
-    images: ["/renmin-cheng.png"],
+    images: ["/renmin-cheng.jpg"],
   },
   twitter: {
     card: "summary",
     title: "Renmin Cheng | Academic Home",
     description: "Game Agents, Embodied AI, and LLM Agents.",
-    images: ["/renmin-cheng.png"],
+    images: ["/renmin-cheng.jpg"],
   },
   icons: {
     icon: "/favicon.svg",
