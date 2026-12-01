@@ -161,3 +161,7 @@ body #main { max-width: 1240px; margin: 32px auto 0; padding: 0 32px; display: g
 }
 
 #main .author__urls .social-x-icon { display: inline-block; width: 1.25em; height: 1em; margin-right: 6px; vertical-align: -.125em; color: #6c7887; }
+
+/* Keep the biography navigation anchor without a visible theme heading. */
+#main .page__content #about-me.sr-only { margin: 0; padding: 0; border: 0; clip-path: inset(50%); }
+#main .page__content #about-me.sr-only::after { display: none; }

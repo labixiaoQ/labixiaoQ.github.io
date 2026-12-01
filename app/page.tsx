@@ -4,10 +4,10 @@ export default function Home() {
   return (
     <>
       <section aria-labelledby="about-me">
-        <h1 id="about-me" className="section-title">About Me</h1>
-        <p>I am <strong>Renmin Cheng (程人民)</strong>, a Ph.D. student at the <a href="https://www.lamda.nju.edu.cn/">LAMDA Group</a>, <a href="https://www.nju.edu.cn/">Nanjing University</a>, advised by <strong>Lanzhe Guo</strong> and <strong>Yufeng Li</strong>.</p>
-        <p>My research interests include <strong>long-horizon game agents, embodied AI, and LLM multi-agent systems</strong>. I focus on structured memory and reasoning to help agents perceive, plan, and act in complex environments, particularly Minecraft. My previous research also includes radar cross-section measurement.</p>
-        <p className="collab-note">🎮 Building agents that can remember, reason, and act over long horizons.</p>
+        <h1 id="about-me" className="sr-only">Renmin Cheng — Biography</h1>
+        <p><strong>Renmin Cheng (程人民)</strong> is a Ph.D. student at the <a href="https://www.lamda.nju.edu.cn/">LAMDA Group</a>, <a href="https://www.nju.edu.cn/">Nanjing University</a>, advised by <strong>Lanzhe Guo</strong> and <strong>Yufeng Li</strong>.</p>
+        <p>Renmin&apos;s research interests include <strong>long-horizon game agents, embodied AI, and LLM multi-agent systems</strong>. Current work focuses on structured memory and reasoning to help agents perceive, plan, and act in complex environments, particularly Minecraft. Earlier research also includes radar cross-section measurement.</p>
+        <p className="collab-note">🤝 I&apos;m always happy to connect with fellow researchers and new friends. If you&apos;d like to collaborate or just chat, feel free to <a href="mailto:chengrm@lamda.nju.edu.cn">drop me an email</a> or set up a coffee chat ☕.</p>
       </section>
       <h2 id="educations" className="section-title">🎓 Education</h2>
       <div className="edu-entry edu-entry--doctoral">
