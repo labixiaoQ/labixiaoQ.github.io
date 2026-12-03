@@ -14,7 +14,7 @@ export default function Home() {
         <a className="edu-logo-link" href="https://www.nju.edu.cn/"><img src="./images/nanjing-emblem.jpg" className="edu-logo" alt="Nanjing University emblem" width="40" height="40" /></a>
         <div className="education-details">
           <div className="education-primary"><strong>Nanjing University</strong> · Ph.D. Student · <a href="https://www.lamda.nju.edu.cn/">LAMDA Group</a> · Electronic Information</div>
-          <div className="education-secondary"><time dateTime="2026-09">Sep 2026</time> – Present · Advisors: <a href="https://www.lamda.nju.edu.cn/guolz/" title="郭兰哲">Lanzhe Guo</a> and <a href="https://cs.nju.edu.cn/liyf/" title="李宇峰">Yufeng Li</a></div>
+          <div className="education-secondary"><time dateTime="2026-09">Sep 2026</time> – Present · Advisors: <a href="https://www.lamda.nju.edu.cn/guolz/" title="郭兰哲"><strong>Lanzhe Guo</strong></a> and <a href="https://cs.nju.edu.cn/liyf/" title="李宇峰"><strong>Yufeng Li</strong></a></div>
         </div>
         <div className="lamda-watermark" aria-hidden="true">
           <img src="./LAMDA.png" alt="" width="206" height="87" />
@@ -24,14 +24,14 @@ export default function Home() {
         <a className="edu-logo-link" href="https://www.hkust-gz.edu.cn/"><img src="./images/hkustgz-logo.png" className="edu-logo edu-logo--hkustgz" alt="HKUST (Guangzhou) emblem" width="40" height="40" /></a>
         <div className="education-details">
           <div className="education-primary"><strong title="Hong Kong University of Science and Technology (Guangzhou)">HKUST (Guangzhou)</strong> · Research Assistant · Open-world Agents &amp; Multi-agent Systems</div>
-          <div className="education-secondary"><time dateTime="2025-05">May 2025</time> – <time dateTime="2026-07">Jul 2026</time> · Advisor: <a href="https://changhao-chen.github.io/" title="陈昶昊">Changhao Chen</a></div>
+          <div className="education-secondary"><time dateTime="2025-05">May 2025</time> – <time dateTime="2026-07">Jul 2026</time> · Advisor: <a href="https://changhao-chen.github.io/" title="陈昶昊"><strong>Changhao Chen</strong></a></div>
         </div>
       </div>
       <div className="edu-entry">
         <a className="edu-logo-link" href="https://www.xidian.edu.cn/"><img src="./images/xidian-emblem.jpg" className="edu-logo" alt="Xidian University emblem" width="40" height="40" /></a>
         <div className="education-details">
           <div className="education-primary"><strong>Xidian University</strong> · Master’s · <span title="State Key Laboratory of Radar Signal Processing">Radar Signal Processing Lab</span> · Information &amp; Communication Engineering</div>
-          <div className="education-secondary"><time dateTime="2021-09">Sep 2021</time> – <time dateTime="2024-06">Jun 2024</time> · Advisors: <a href="https://web.xidian.edu.cn/rxie/" title="谢荣">Rong Xie</a>, <a href="https://web.xidian.edu.cn/ranlei/" title="冉磊">Lei Ran</a> and <a href="https://web.xidian.edu.cn/liuzheng/" title="刘峥">Zheng Liu</a></div>
+          <div className="education-secondary"><time dateTime="2021-09">Sep 2021</time> – <time dateTime="2024-06">Jun 2024</time> · Advisors: <a href="https://web.xidian.edu.cn/rxie/" title="谢荣"><strong>Rong Xie</strong></a>, <a href="https://web.xidian.edu.cn/ranlei/" title="冉磊"><strong>Lei Ran</strong></a> and <a href="https://web.xidian.edu.cn/liuzheng/" title="刘峥"><strong>Zheng Liu</strong></a></div>
         </div>
       </div>
       <h2 id="research" className="section-title">🔎 Research Interests</h2>
