@@ -30,7 +30,7 @@ export default function Home() {
       <div className="edu-entry">
         <a className="edu-logo-link" href="https://www.xidian.edu.cn/"><img src="./images/xidian-emblem.jpg" className="edu-logo" alt="Xidian University emblem" width="40" height="40" /></a>
         <div className="education-details">
-          <div className="education-primary"><strong>Xidian University</strong> · Master’s · <span title="State Key Laboratory of Radar Signal Processing">Radar Signal Processing Lab</span> · Information &amp; Communication Engineering</div>
+          <div className="education-primary"><strong>Xidian University</strong> · Master’s · Information &amp; Communication Engineering</div>
           <div className="education-secondary"><time dateTime="2021-09">Sep 2021</time> – <time dateTime="2024-06">Jun 2024</time> · Advisors: <a href="https://web.xidian.edu.cn/rxie/" title="谢荣"><strong>Rong Xie</strong></a>, <a href="https://web.xidian.edu.cn/ranlei/" title="冉磊"><strong>Lei Ran</strong></a> and <a href="https://web.xidian.edu.cn/liuzheng/" title="刘峥"><strong>Zheng Liu</strong></a></div>
         </div>
       </div>
