@@ -35,7 +35,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <head><link rel="stylesheet" href="./template/css/main.css" /></head>
+      <head><link rel="stylesheet" href="/template/css/main.css" /></head>
       <body><SiteShell>{children}</SiteShell></body>
     </html>
   );

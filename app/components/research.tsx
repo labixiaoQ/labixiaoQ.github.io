@@ -115,7 +115,7 @@ export function Publications({ standalone = false }: { standalone?: boolean }) {
             <div className="paper-figure-wrap">
               <span className="badge">{paper.badge}</span>
             </div>
-            <PaperFigure src={`./images/papers/${paper.figure}`} alt={paper.figureAlt} title={paper.title} width={paper.figureWidth} height={paper.figureHeight} />
+            <PaperFigure src={`/images/papers/${paper.figure}`} alt={paper.figureAlt} title={paper.title} width={paper.figureWidth} height={paper.figureHeight} />
           </figure>
           <div className="paper-box-text">
             <p className="paper-authors"><Authors names={paper.authors} /></p>

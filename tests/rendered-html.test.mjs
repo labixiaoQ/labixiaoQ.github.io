@@ -3,7 +3,7 @@ import { access, readFile } from "node:fs/promises";
 import test from "node:test";
 
 const output = new URL("../out/", import.meta.url);
-const pages = ["index.html", "publication.html", "software.html", "blog.html"];
+const pages = ["index.html", "publication/index.html", "software/index.html", "blog/index.html"];
 
 for (const page of pages) {
   test(`${page} exports complete content and valid local links`, async () => {
@@ -15,12 +15,13 @@ for (const page of pages) {
     assert.doesNotMatch(html, /Your site is taking shape|Codex is working/);
     for (const [, value] of html.matchAll(/(?:href|src)="([^"]+)"/g)) {
       if (/^(?:https?:|mailto:|data:)/.test(value)) continue;
-      const target = value.startsWith("/")
+      let target = value.startsWith("/")
         ? new URL(value.slice(1), output)
         : new URL(value, file);
       const hash = decodeURIComponent(target.hash.slice(1));
       target.hash = "";
       target.search = "";
+      if (target.pathname.endsWith("/")) target = new URL("index.html", target);
       await access(target);
       if (hash && target.pathname.endsWith(".html")) {
         const destination = await readFile(target, "utf8");
@@ -32,9 +33,9 @@ for (const page of pages) {
 
 test("preserves the supplied research and honest blog empty state", async () => {
   const home = await readFile(new URL("index.html", output), "utf8");
-  const publications = await readFile(new URL("publication.html", output), "utf8");
-  const software = await readFile(new URL("software.html", output), "utf8");
-  const blog = await readFile(new URL("blog.html", output), "utf8");
+  const publications = await readFile(new URL("publication/index.html", output), "utf8");
+  const software = await readFile(new URL("software/index.html", output), "utf8");
+  const blog = await readFile(new URL("blog/index.html", output), "utf8");
   for (const html of [home, publications]) {
     assert.match(html, /WISE: A Long-Horizon Agent in Minecraft with Why-Which Reasoning/);
     assert.match(html, /Research on RCS Measurement Methods Based on Global Adaptive Extraction/);
@@ -54,4 +55,19 @@ test("preserves the supplied research and honest blog empty state", async () => 
   await access(new URL(".nojekyll", output));
   await access(new URL("template/fonts/fa-solid-900.woff2", output));
   await access(new URL("template/fonts/fa-brands-400.woff2", output));
+});
+
+test("clean page URLs retain working legacy shared links", async () => {
+  for (const page of ["publication", "software", "blog"]) {
+    const clean = await readFile(new URL(`${page}/index.html`, output), "utf8");
+    const legacy = await readFile(new URL(`${page}.html`, output), "utf8");
+    assert.equal(legacy, clean, `${page}: legacy link must serve the current page`);
+  }
+  for (const file of pages) {
+    const html = await readFile(new URL(file, output), "utf8");
+    for (const [, href] of html.matchAll(/href="([^"]+)"/g)) {
+      if (/^(?:https?:|mailto:|data:)/.test(href)) continue;
+      assert.doesNotMatch(href, /\.html(?:[?#]|$)/, `${file}: legacy navigation link ${href}`);
+    }
+  }
 });

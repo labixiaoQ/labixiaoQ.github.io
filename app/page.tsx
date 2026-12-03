@@ -47,10 +47,10 @@ export default function Home() {
         <li><time dateTime="2026-06">June 2026</time> — Our paper <a href="https://arxiv.org/abs/2606.12852">WISE</a> is available on arXiv.</li>
       </ul>
       <Publications />
-      <p className="section-link"><a href="./publication.html">View publications →</a></p>
+      <p className="section-link"><a href="/publication/">View publications →</a></p>
       <h2 id="software" className="section-title">💻 Software</h2>
       <Software />
-      <p className="section-link"><a href="./software.html">Explore software →</a></p>
+      <p className="section-link"><a href="/software/">Explore software →</a></p>
       <h2 id="experience" className="section-title">💼 Experience</h2>
       <div className="experience-list">
         <article>
@@ -60,7 +60,7 @@ export default function Home() {
         </article>
       </div>
       <h2 id="blog" className="section-title">✍️ Blog</h2>
-      <p>No posts yet. <a href="./blog.html">Visit the blog →</a></p>
+      <p>No posts yet. <a href="/blog/">Visit the blog →</a></p>
     </>
   );
 }

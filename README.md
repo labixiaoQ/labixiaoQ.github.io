@@ -13,8 +13,10 @@ npm ci
 npm run dev
 ```
 
-The development routes are `/`, `/publication`, `/software`, and `/blog`.
-The `.html` navigation links also work in development through local rewrites.
+The page URLs are `/`, `/publication/`, `/software/`, and `/blog/`.
+Legacy `.html` links remain available and normalize to these clean URLs, preserving
+query parameters and section anchors. The export creates directory indexes for
+GitHub Pages and copies aliases for old shared links.
 To preview the exact GitHub Pages output:
 
 ```sh

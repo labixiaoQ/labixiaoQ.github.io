@@ -10,7 +10,7 @@ export function SiteShell({ children }: { children: React.ReactNode }) {
       <div id="main">
         <aside className="sidebar sticky" aria-label="Profile">
           <div itemScope itemType="https://schema.org/Person" className="profile_box">
-            <div className="author__avatar"><img src="./renmin-cheng.jpg" alt="Portrait of Renmin Cheng" itemProp="image" width="180" height="180" /></div>
+            <div className="author__avatar"><img src="/renmin-cheng.jpg" alt="Portrait of Renmin Cheng" itemProp="image" width="180" height="180" /></div>
             <div className="author__content">
               <h2 className="author__name" itemProp="name">Renmin Cheng</h2>
               <p className="author__bio">Ph.D. Student<br />Nanjing University</p>
